@@ -1,4 +1,4 @@
-# 🚇 Transit Accessibility & Housing Unaffordability in Montréal
+# Transit Accessibility & Housing Unaffordability in Montréal
 
 **BD Lions · BD Data Challenge 2026 · Concordia University**  
 *Farbod Abbasi · Houman Haghi · Mahan Mollajafari*
