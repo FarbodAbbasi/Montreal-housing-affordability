@@ -52,7 +52,7 @@ This repository contains:
 Montreal-housing-affordability/
 ├── README.md
 ├── report/
-│   └── BDLions_2026_BDDataChallenge_Report.pdf
+│   └── BDLions_2026_BD_DataChallenge.pdf
 ├── figures/
 │   ├── housing-unaffordability-map.png
 │   ├── vulnerable-groups.png
